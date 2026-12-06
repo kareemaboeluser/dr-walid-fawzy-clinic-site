@@ -1,6 +1,6 @@
 import React from 'react';
 import poster from './assets/poster.png';
-import logo from './assets/logo.jpg';
+import logo from './assets/logo.png';
 
 const services: { name: string; detail?: string }[] = [
   { name: 'جراحات اليد والطرف العلوي' },
@@ -126,11 +126,6 @@ export function App() {
             <br />
             ٩ شارع الجلاء — فيكتوريا، الإسكندرية
           </p>
-          <ul className="marks">
-            <li>أمام نقطة شرطة الحرية</li>
-            <li>أعلى مخبوزات قصر عابدين</li>
-            <li>الدور الثاني</li>
-          </ul>
         </div>
         <div className="find-col">
           <h2>التواصل</h2>

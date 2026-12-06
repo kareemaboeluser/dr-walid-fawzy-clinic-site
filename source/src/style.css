@@ -79,9 +79,6 @@ ul,ol{list-style:none}
 .find{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(20px,4vw,60px);padding-top:clamp(34px,5.4vw,72px);padding-bottom:clamp(34px,5vw,64px)}
 .find h2{font-family:var(--disp);font-weight:700;font-size:clamp(20px,2.4vw,26px);line-height:1.4;border-bottom:1px solid var(--ink);padding-bottom:10px;margin-bottom:18px}
 .addr-lg{font-size:clamp(17px,2vw,21px);font-weight:600;line-height:1.8}
-.marks{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 18px}
-.marks li{font-size:14.5px;color:var(--muted);position:relative;padding-inline-start:13px}
-.marks li::before{content:'';position:absolute;inset-inline-start:0;top:.72em;width:5px;height:5px;background:var(--rule)}
 .contacts li{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-block:11px;border-bottom:1px solid var(--rule)}
 .contacts li:first-child{border-top:1px solid var(--rule)}
 .c-lab{font-size:14px;color:var(--muted)}

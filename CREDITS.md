@@ -3,10 +3,12 @@
 Site 13 of the 30-clinic set. Repo: dr-walid-fawzy-clinic-site.
 
 ## Images
-- `assets/poster-*.png` — the doctor's portrait cutout, taken from the clinic's own site
-  (wldfwz1177.wixsite.com/website), used unretouched apart from trimming transparent margins
-  and resizing. It is the clinic's own image, not stock.
-- `assets/logo-*.jpg` — the clinic's own logo, from the same site, resized only.
+- `assets/poster-*.png` — the doctor's portrait, taken from the clinic's own site
+  (wldfwz1177.wixsite.com/website). Cropped to head and shoulders above the name plates that sit
+  on the original cutout; nothing inside the crop is retouched, recoloured or removed. The clinic's
+  own image, not stock.
+- `assets/logo-*.png` — the clinic's own emblem, from the same site, cropped to its round disc so
+  no white tile sits on the cream page. Unaltered inside the disc.
 
 No third-party photography, no CC BY-SA, nothing licensed for reuse from a stock library.
 
