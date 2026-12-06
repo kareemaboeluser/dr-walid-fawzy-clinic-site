@@ -58,8 +58,10 @@ export function App() {
             <span className="sq" aria-hidden="true" />
             فيكتوريا، الإسكندرية — شارع الجلاء
           </p>
+          <p className="fee-lab">الكشف</p>
           <h1 className="fee">
-            الكشف <span className="fee-num">٢٥٠</span> جنيهًا
+            <span className="fee-num">٢٥٠</span>
+            <span className="fee-unit">جنيهًا</span>
           </h1>
           <p className="hours">كل يوم من ٧ إلى ٩ مساءً، ما عدا الجمعة</p>
           <hr className="rule" />
