@@ -34,7 +34,7 @@ const days = [
 ];
 
 const TEL = 'tel:01008288323';
-const WA = 'https://wsend.co/201008288323';
+const WA = 'https://wa.me/201008288323';
 const FB = 'https://www.facebook.com/profile.php?id=100068581434448';
 
 export function App() {
